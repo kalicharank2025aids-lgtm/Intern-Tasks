@@ -1,4 +1,4 @@
-# Day 11 — PulseWorks API Tests and Security Audit
+# Day 11 - PulseWorks API Tests and Security Audit
 
 This is the Day 11 update to the existing PulseWorks app, not a separate application.
 
@@ -29,8 +29,8 @@ The APIs are available at `GET /api/dashboard` and `GET /api/analytics`; both re
 Before fixes, `npm audit` identified the transitive `ws` package in the frontend:
 
 - **Severity:** High
-- **Affected package/range:** `ws` 8.0.0–8.22.2
-- **Path:** `socket.io-client` → `engine.io-client` → `ws`
+- **Affected package/range:** `ws` 8.0.0 to 8.22.2
+- **Path:** `socket.io-client` -> `engine.io-client` -> `ws`
 - **Impact:** An unbounded automatic pong-response issue could cause memory exhaustion and denial of service for a WebSocket service.
 
 `npm audit fix` was attempted. npm proposed a forced downgrade of `socket.io-client` to 4.2.0, so that breaking workaround was avoided. Instead, the frontend pins the compatible patched `ws` line with an npm override (`^8.23.1`), preserving `socket.io-client` 4.8.4.
