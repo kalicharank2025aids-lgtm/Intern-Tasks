@@ -17,11 +17,16 @@ The project is organized into separate folders based on days to make the tasks e
 | DAY6 | Day 6 tasks and practice |
 | DAY7 | Day 7 tasks and practice |
 | DAY8 | Day 8 tasks and practice |
+| DAY9 | Gemini AI chatbot built with React and Express |
 
 ## Technologies Used
 - HTML
 - CSS
 - JavaScript
+- React
+- Tailwind CSS
+- Node.js and Express
+- Google Gemini API
 
 ## Purpose
 - Improve programming skills.
