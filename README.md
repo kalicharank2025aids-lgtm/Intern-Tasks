@@ -18,6 +18,9 @@ The project is organized into separate folders based on days to make the tasks e
 | DAY7 | Day 7 tasks and practice |
 | DAY8 | Day 8 tasks and practice |
 | DAY9 | Gemini AI chatbot built with React and Express |
+| day 12 | Vite frontend starter and Node.js/Docker practice |
+| day 13 | PulseWorks full-stack workspace with React, Express, MongoDB, and Socket.IO |
+| day 14 | Node.js calculator, Jest tests, and an Express server example |
 
 ## Technologies Used
 - HTML
@@ -27,6 +30,10 @@ The project is organized into separate folders based on days to make the tasks e
 - Tailwind CSS
 - Node.js and Express
 - Google Gemini API
+- Vite
+- Docker and Docker Compose
+- MongoDB and Socket.IO
+- Jest
 
 ## Purpose
 - Improve programming skills.
