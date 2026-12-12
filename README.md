@@ -21,6 +21,7 @@ The project is organized into separate folders based on days to make the tasks e
 | day 12 | Vite frontend starter and Node.js/Docker practice |
 | day 13 | PulseWorks full-stack workspace with React, Express, MongoDB, and Socket.IO |
 | day 14 | Node.js calculator, Jest tests, and an Express server example |
+| day 15 | Pulsework RAG API for indexing TXT documents with Gemini and Pinecone and answering questions |
 
 ## Technologies Used
 - HTML
@@ -30,6 +31,8 @@ The project is organized into separate folders based on days to make the tasks e
 - Tailwind CSS
 - Node.js and Express
 - Google Gemini API
+- Pinecone
+- Multer
 - Vite
 - Docker and Docker Compose
 - MongoDB and Socket.IO
